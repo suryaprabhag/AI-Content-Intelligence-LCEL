@@ -2,6 +2,12 @@
 
 A Streamlit app that turns a topic or a passage of text into six content outputs in one request. It uses **LangChain Expression Language (LCEL)** to validate input, select the appropriate prompt, and run independent generation tasks in parallel with **Groq**.
 
+## Live Demo
+
+[Open the app on Streamlit](https://ai-content-intelligence-lcel.streamlit.app/)
+
+Try a topic like `Retrieval augmented generation` or paste a passage to generate a six-part content report.
+
 ## Features
 
 - **Topic mode** generates an overview of a subject you want to explore.
